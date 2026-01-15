@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #333030;
+    
+}
+
+header {
+    text-align: center;
+    color: #f0f0f0;
+}
+
+section {
+    border: 2px solid gray;
+    color: #e3e3e3;
+    margin: 20px 0px;
+}
+
+section.colours {
+    width: 960px;
+    padding: 0px 10px 20px 10px;
+    margin: 0 auto;
+}
+
+.grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.grid-item {
+    text-align: center;
+}
+
+.grid-item.fonts {
+    flex: 0 0 calc(625px);
+    margin-right: 5px;
+}
+
+.grid-item.styling {
+    flex: 0 0 calc(325px);
+    margin-left: 5px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 30px;
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 22px;
+}
+
+h3 {
+    font-style: italic;
+    font-size: 18px;
+    margin-left: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 20px;
+    border: 2px solid gray;
+    text-align: center;
+}
+
+table {
+    border-spacing: 5px;
+    margin: 0 auto
+}
+
+.bracket:before {
+    content: '<'
+}
+
+.bracket:after {
+    content: '>'
+}
+
+.colour-square {
+    margin-left: 5px;
+    border: 1px solid white
+}
+
+.colour-square#colour-name {
+    background-color: purple;
+}
+
+.colour-square#rgb {
+    background-color: rgba(63, 23, 115);
+}
+
+.colour-square#rgba {
+    background-color: rgba(63, 23, 115, 0.4);
+}
+
+.colour-square#hsl {
+    background-color: hsl(266, 67%, 27%);
+}
+
+.colour-square#hsla {
+    background-color: hsl(266, 67%, 27%, 0.4);
+}
+
+.colour-square#hexidecimal {
+    background-color: #3f1773;
+}
+
+/* fonts */
+
+.arial {
+    font-family: Arial;
+}
+
+.georgia {
+    font-family: Georgia;
+}
+
+.fantasy {
+    font-family: fantasy;
+}
+
+.verdana {
+    font-family: Verdana;
+}
+
+.tahoma {
+    font-family: Tahoma;
+}
+
+.garamond {
+    font-family: Garamond;
+}
+
+.courier_new {
+    font-family: "Courier New";
+}
+
+.trebuchet_MS {
+    font-family: "Trebuchet MS"
+}
+
+.styling h1 {
+    font-weight: 700;
+    font-size: 28px;
+}

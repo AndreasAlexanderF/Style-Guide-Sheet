@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Style Guide Project</title>
+        <link href="./resources/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <h1>My Website Style Guide</h1>
+            <h2>By: Andreas :D</h2>
+        </header>
+
+        <section class="colours">
+            <h3>Methods of applying colour:</h3>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Use</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Colour names</td>
+                    <td>Picking colour through the standard library of colour names</td>
+                    <td>Purple<span class="colour-square" id="colour-name">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+                <tr>
+                    <td>Hexidecimal</td>
+                    <td>Picking colour through its hex digit</td>
+                    <td>#3f1773<span class="colour-square" id="hexidecimal">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+                <tr>
+                    <td>RGB</td>
+                    <td>Picking colour through it's red, green, blue variables</td>
+                    <td>rgb(63, 23, 115)<span class="colour-square" id="rgb">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+                <tr>
+                    <td>RGBA</td>
+                    <td>The same as the RGB method but with an added parameter for its alpha variable</td>
+                    <td>rgba(63, 23, 115, 0.4)<span class="colour-square" id="rgba">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+                <tr>
+                    <td>HSL</td>
+                    <td>Picking colour through it's hue, saturation, lightness variables</td>
+                    <td>hsl(266, 67%, 27%)<span class="colour-square" id="hsl">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+                <tr>
+                    <td>HSLA</td>
+                    <td>The same as the HSL method but with an added parameter for its alpha variable</td>
+                    <td>hsla(266, 67%, 27%, 0)<span class="colour-square" id="hsla">&nbsp&nbsp&nbsp&nbsp</span></td>
+                </tr>
+            </table>
+        </section>
+
+        <div class="grid-container">
+            <section class="fonts grid-item">
+                <h3>Font types:</h3>
+                <table>
+                    <tr>
+                        <th>Font</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Times New Roman</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="arial">
+                        <td>Arial</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="georgia">
+                        <td>Georgia</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="verdana">
+                        <td>Verdana</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="tahoma">
+                        <td>Tahoma</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="garamond">
+                        <td>Garamond</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="courier_new">
+                        <td>Courier New</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                    <tr class="trebuchet_MS">
+                        <td>Trebuchet MS</td>
+                        <td>Sphinx of black quartz, judge my vow</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="styling grid-item">
+                <h3>Text Styling:</h3>
+                <h1><span class="bracket">h1</span>: Main page heading</h1>
+                <p>font-weight: 700</p>
+                <p>font-size: 28px</p>
+                
+                <h2><span class="bracket">h2</span>: Subtitle heading</h2>
+                <p>font-weight: 600</p>
+                <p>font-size: 22px</p>
+
+                <h3><span class="bracket">h3</span>: Paragraph heading</h3>
+                <p>font-weight: 600</p>
+                <p>font-size: 18px</p>
+                <p>font-style: italic</p>
+            </section>
+        </div>
+    </body>
+</html>
