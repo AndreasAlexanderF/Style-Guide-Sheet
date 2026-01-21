@@ -19,14 +19,16 @@ section {
 }
 
 section.colours {
-    width: 960px;
+    display: flex;
+    flex-direction: column;
+    min-width: 100px;
+    max-width: 960px;
     padding: 0px 10px 20px 10px;
     margin: 0 auto;
 }
 
 .grid-container {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
 }
 
@@ -34,13 +36,16 @@ section.colours {
     text-align: center;
 }
 
+/* fonts width (625) + styling width (325) + margin (10) = colours width (960) */
+
 .grid-item.fonts {
-    flex: 0 0 calc(625px);
+    width: 625px;
     margin-right: 5px;
 }
 
 .grid-item.styling {
-    flex: 0 0 calc(325px);
+    width: 325px;
+    flex-shrink: 1;
     margin-left: 5px;
 }
 
